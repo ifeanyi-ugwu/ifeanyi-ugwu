@@ -1,16 +1,21 @@
-## Hi there 👋
+# ifeanyi ugwu
 
-<!--
-**ifeanyi-ugwu/ifeanyi-ugwu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer. I build the infrastructure layer: payments, distributed systems, APIs that scale.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack**
+
+TypeScript · JavaScript · React · Next.js · Node.js · Python · PHP · Laravel · GraphQL · PostgreSQL · MongoDB · Redis · Kafka · RabbitMQ · Docker · Kubernetes · AWS · Rust · Solidity
+
+---
+
+**Open source**
+
+Contributor to [graphql-scalars](https://github.com/Urigo/graphql-scalars) — ULID, GeoJSON, Countries, Cuid2 scalars
+
+---
+
+**Elsewhere**
+
+[ifeanyiugwu.dev](https://ifeanyiugwu.dev) · [LinkedIn](https://linkedin.com/in/ifeanyi-ugwu) · valentineifeanyiugwu@outlook.com
